@@ -1,5 +1,5 @@
 # 🇵🇷 The Ultimate Puerto Rico Family Vacation
-**Dates:** July 9 – July 20, 2026 (11 Nights)  
+**Dates:** July 9 – July 20, 2027 (11 Nights)  
 **Group Size:** 7 People (5 Adults: 51, 49, 47, 26, 22 | 2 Kids: 10, 7)  
 
 ---
